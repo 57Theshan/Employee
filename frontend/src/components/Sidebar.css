@@ -1,0 +1,38 @@
+.sidebar {
+  width: 380px;
+  height: 120vh;
+  background: #f5f7fa;
+  padding: 15px 10px;
+  border-right: 1px solid #dcdcdc;
+  box-sizing: border-box;
+}
+.logo {
+  font-size: 40px;
+  font-weight: 500;
+  color: #0077ff;
+  text-align: center;
+  padding: 25px 10px 0px  0px;
+}
+.menu {
+  margin: 0;
+  padding: 8px 0px;
+}
+.menu li {
+  list-style: none;
+  padding: 25px 35px;
+  margin: 13px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 20px;
+  color: #555;
+  background: transparent;
+
+ 
+}
+.menu li.active {
+  background: #0077ff;
+  color: #fff;
+  border-radius: 0 50px 50px 0;
+  
+}

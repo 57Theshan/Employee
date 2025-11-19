@@ -1,0 +1,16 @@
+.layout {
+  display: flex;
+  background: #fff;
+}
+
+.main {
+  flex: 1;
+  background: #fff;
+  position: relative;
+  padding-top: 20px; /* space below header */
+}
+
+.content {
+  margin-top: 40px; /* EmployeePage below header line */
+  padding: 0 25px;
+}
